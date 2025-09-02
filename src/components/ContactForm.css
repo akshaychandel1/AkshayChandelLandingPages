@@ -1,0 +1,134 @@
+.contactform-container {
+    display: flex;
+    height: 100vh;
+    background-color: #0D0D0D;  /* Changed to light rose */
+    color: #ffffff;  /* Changed to black for better contrast on light background */
+    position: relative;    
+    overflow: hidden;      
+    z-index: 1;
+    padding-top: 80px;
+  }
+  
+  .map-section {
+    flex: 1;
+   height: 600px;
+width: 550px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-left: 140px;
+  }
+  
+  .map-section iframe {
+    border: none;
+    border-radius: 20px;
+    max-width: 550px;
+  }
+  
+  
+  .form-section {
+    flex: 1;
+    border-radius: 10px;
+    height: 590px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative; 
+    overflow: hidden;   
+    z-index: 1;
+  }
+  .orange-glow1 {
+    position: absolute;
+    top: 200px;
+    left: -80px; 
+    width:100%;
+    height: 500px;
+    background: radial-gradient(circle, #BE123C 0%, transparent 10%);  /* Changed from #FF520E to rose */
+    filter: blur(200px);
+    opacity: 0.5;
+    z-index: 0;
+    pointer-events: none;
+  }
+   
+
+  .form-section h2 {
+    margin-bottom: 1.5rem;
+    font-size: 2rem;
+    font-family: "Inter", sans-serif;
+    color: #ffffff;  /* Changed to black for better contrast */
+    font-size: 42px;
+  }
+  
+  .form-section input,
+  .form-section textarea {
+    font-family: "Inter", sans-serif;
+    width: 480px;
+    color: #ffffff;  /* Changed to black for better contrast */
+    border: 1px solid #BE123C;  /* Changed to rose color for better visibility */
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 5px;
+    resize: none;
+  }
+
+
+  
+  .form-section button:disabled {
+    background-color: #555;
+    cursor: not-allowed;
+  }
+  .send-button {
+    position: relative;
+    overflow: hidden;
+    font-family: "Inter", sans-serif;
+    background-color: #E11D48;  /* Changed from #FF520E to rose */
+    color: white;
+    width: 480px;
+    margin-top: 20px;
+    height: 50px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 18px;
+    line-height: 50px; 
+    text-align: center;
+    transition: background 0.3s ease;
+  }
+  
+  .send-button span {
+    display: block;
+    position: absolute;
+    left: 0;
+    width: 100%;
+    top: 0;
+    height: 50px;
+    line-height: 50px; 
+    transition: transform 0.4s ease;
+    pointer-events: none;
+  }
+  
+  .send-button span:first-child {
+    position: relative; 
+    transform: translateY(0);
+    pointer-events: auto;
+  }
+  
+  .send-button span:last-child {
+    transform: translateY(100%);
+  }
+  
+  .send-button:hover span:first-child {
+    transform: translateY(-100%);
+  }
+  
+  .send-button:hover span:last-child {
+    transform: translateY(0);
+  }
+  
+  /* Disabled state */
+  .send-button:disabled {
+    background-color: #555;
+    cursor: not-allowed;
+  }
+  
